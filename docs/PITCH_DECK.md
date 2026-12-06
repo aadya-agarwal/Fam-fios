@@ -2,7 +2,7 @@
 ## Federated Adaptive Multi-Tenant Fitness Infrastructure Operating System
 
 **Patented Architecture Reference:** Invention Disclosure `24BIT0370-24BIT0390-IDF-01`  
-**Presenters:** Aadya Agarwal, Tanishka Shah & The FAM-FIOS Engineering Team  
+**Presenters:** Aadya Agarwal & Tanishka Shah  
 **Institution:** Vellore Institute of Technology (VIT SCORE)  
 **Target Audience:** Academic Juries, Enterprise Gym Franchises, Cloud Evaluators, and Investors  
 
@@ -35,7 +35,7 @@
 |           "The Autonomous Operating System for Global Gym Franchise Networks"     |
 |                                                                                   |
 |   Invention Disclosure: 24BIT0370-24BIT0390-IDF-01 | VIT SCORE                    |
-|   Presented by: Aadya Agarwal, Tanishka Shah & Research Collaborators             |
+|   Presented by: Aadya Agarwal & Tanishka Shah                                     |
 +-----------------------------------------------------------------------------------+
 ```
 

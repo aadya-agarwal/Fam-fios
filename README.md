@@ -233,4 +233,4 @@ Deploy directly to enterprise AWS infrastructure without local Docker. See [`AWS
 > **Invention Disclosure:** *Federated Adaptive Multi-Tenant Fitness Infrastructure Operating System (FAM-FIOS)*  
 > **Reference ID:** `24BIT0370-24BIT0390-IDF-01`  
 > **Institution:** Vellore Institute of Technology (VIT SCORE)  
-> **Authors:** Aadya Agarwal, Tanishka Shah & Research Collaborators
+> **Authors:** Aadya Agarwal & Tanishka Shah

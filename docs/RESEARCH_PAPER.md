@@ -2,7 +2,7 @@
 
 **Invention Disclosure Reference:** `24BIT0370-24BIT0390-IDF-01`  
 **Institution:** School of Computer Science and Engineering, Vellore Institute of Technology (VIT SCORE)  
-**Authors:** Aadya Agarwal, Tanishka Shah & Research Collaborators  
+**Authors:** Aadya Agarwal & Tanishka Shah  
 **Date:** October 2026  
 **Status:** Patent Pending / Architecture Specification & Empirical Report  
 
