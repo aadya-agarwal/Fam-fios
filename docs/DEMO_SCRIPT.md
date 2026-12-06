@@ -2,7 +2,7 @@
 ## Autonomous Federated Adaptive Multi-Tenant Fitness Infrastructure OS
 
 **Patented Architecture Reference:** Invention Disclosure `24BIT0370-24BIT0390-IDF-01` (VIT SCORE)  
-**Presenter:** Tanishka Shah  
+**Presenters:** Aadya Agarwal & Tanishka Shah  
 **Target Duration:** Exactly 5 Minutes (00:00 – 05:00)  
 **Live URL / Port:** `http://localhost:8501` (Streamlit Cockpit)  
 
@@ -27,7 +27,7 @@
 **Screen Setup:** Streamlit App title header showing badges: `[tests 35/35 passing]`, `[Invention Disclosure 24BIT0370-24BIT0390-IDF-01]`.
 
 **Spoken Dialogue:**
-> *"Hello everyone! My name is Tanishka Shah, and today I am excited to demonstrate **FAM-FIOS**—the Federated Adaptive Multi-Tenant Fitness Infrastructure Operating System, developed based on Invention Disclosure `24BIT0370-24BIT0390-IDF-01` at VIT SCORE.*  
+> *"Hello everyone! We are Aadya Agarwal and Tanishka Shah, and today we are excited to demonstrate **FAM-FIOS**—the Federated Adaptive Multi-Tenant Fitness Infrastructure Operating System, developed based on Invention Disclosure `24BIT0370-24BIT0390-IDF-01` at VIT SCORE.*  
 >  
 > *Modern gym franchises face a critical trilemma: How do competing gym branches share artificial intelligence to improve member retention without leaking proprietary member data? How do they handle extreme morning and evening rush-hour surges? And how do we prevent catastrophic cross-tenant data leaks?*  
 >  
@@ -39,7 +39,7 @@
 **Navigation:** Click tab **`🔐 1. Zero-Password OTP Auth`** in the sidebar.
 
 **Action Steps:**
-1. In the **Select Demo Persona** quick-selector, choose **`Tanishka Shah (Member - Baner High Street Franchise)`**.
+1. In the **Select Demo Persona** quick-selector, choose **`Riya Mehta (Member - Baner High Street Franchise)`**.
 2. Point your cursor to the auto-filled registered phone number: `+91 90000 00001`.
 3. Click the blue button **`📲 Send AWS SNS Login OTP`**.
 4. Observe the interactive **AWS SNS SMS Push Alert Card** that animates on screen:
@@ -48,7 +48,7 @@
    - Expiry countdown: *`Valid for 5 minutes`*.
 5. Click **`⚡ 1-Click Auto-Fill OTP`**, then click **`🔓 Verify OTP & Log In`**.
 6. Show the persistent **Sidebar Session Widget**:
-   - Status: `🟢 Active Session: Tanishka Shah`
+   - Status: `🟢 Active Session: Riya Mehta`
    - Home Branch: `Titan Fitness — Baner High Street Franchise`
    - Role badge: `🟢 Member`.
 

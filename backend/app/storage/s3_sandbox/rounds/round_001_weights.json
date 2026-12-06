@@ -5,11 +5,11 @@
     "tenant_2"
   ],
   "global_weights": [
-    0.2461,
-    0.4492,
-    0.2951,
-    0.4953,
-    0.1543
+    0.2499,
+    0.4592,
+    0.3004,
+    0.5061,
+    0.1477
   ],
   "average_loss": 0.025,
   "privacy_guarantee": "Epsilon=1.5, Zero Raw Data Shared"

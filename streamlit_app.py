@@ -646,7 +646,7 @@ if portal_mode == "🔐 Member & Admin Login (via OTP)":
                 st.markdown("**⚡ Quick-Select Demo Persona (1-Click Test):**")
                 c_demo1, c_demo2, c_demo3, c_demo4 = st.columns(4)
                 with c_demo1:
-                    if st.button("👤 Tanishka Shah\n(Titan Member)", use_container_width=True):
+                    if st.button("👤 Riya Mehta\n(Titan Member)", use_container_width=True):
                         st.session_state.login_input_ident = "+91 90000 00001"
                         st.rerun()
                 with c_demo2:
@@ -795,9 +795,9 @@ if portal_mode == "🔐 Member & Admin Login (via OTP)":
                                 }
                             else:
                                 raw_id = str(otp_rec.get("raw_identifier", ""))
-                                is_tanishka = ("900000" in raw_id) or ("tanishka" in raw_id.lower())
-                                if is_tanishka:
-                                    resolved_name = "Tanishka Shah"
+                                is_demo_persona = ("9000000001" in "".join(c for c in raw_id if c.isdigit())) or ("riya.mehta" in raw_id.lower())
+                                if is_demo_persona:
+                                    resolved_name = "Riya Mehta"
                                 elif "@" in raw_id:
                                     prefix = raw_id.split("@")[0].replace(".", " ").replace("_", " ").title()
                                     resolved_name = prefix if len(prefix) > 2 else "Verified Gym Member"
@@ -2431,8 +2431,8 @@ elif portal_mode == "🏋️ Gym Member / User View":
     mem_email = str(active_mem_session.get("email", "") if active_mem_session else (auth_user.get("email", "") if auth_user else "")).lower()
     mem_phone = str(active_mem_session.get("phone", "") if active_mem_session else (auth_user.get("phone", "") if auth_user else ""))
     
-    if "tanishka" in mem_email or "900000" in mem_phone:
-        default_mem_name = "Tanishka Shah"
+    if "riya.mehta" in mem_email or "9000000001" in "".join(c for c in mem_phone if c.isdigit()):
+        default_mem_name = "Riya Mehta"
     elif active_mem_session and active_mem_session.get("name") and active_mem_session["name"] != "Verified Gym Member":
         default_mem_name = active_mem_session["name"]
     elif auth_user and auth_user.get("full_name") and auth_user["full_name"] != "Verified Gym Member":
@@ -2440,7 +2440,7 @@ elif portal_mode == "🏋️ Gym Member / User View":
     elif tenant_mems:
         default_mem_name = tenant_mems[0].name
     else:
-        default_mem_name = "Tanishka Shah"
+        default_mem_name = "Riya Mehta"
 
     if active_mem_session:
         active_mem_session["name"] = default_mem_name

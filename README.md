@@ -85,7 +85,7 @@ The complete interactive operating system is delivered via **Streamlit** (`strea
 - **Passwordless Mobile & Email Login**: Members, trainers, and gym administrators authenticate without passwords using their registered Mobile Number (e.g. `+91 90000 00001`) or Email.
 - **AWS SNS SMS Gateway**: Dispatches live one-time passwords via Amazon Simple Notification Service with E.164 phone formatting and carrier sandbox fallback.
 - **Cryptographic OTP Generation**: 6-digit numeric OTPs generated via CSPRNG (`secrets.randbelow`) and verified using constant-time HMAC digest comparisons (`hmac.compare_digest`) to eliminate side-channel timing attacks.
-- **1-Click Auto-Fill OTP**: Instant test fill button (`⚡ 1-Click Auto-Fill OTP`) alongside quick demo personas (**Tanishka Shah**, **Sarah Jenkins**, **Titan Executive Admin**, **Coach Alex**).
+- **1-Click Auto-Fill OTP**: Instant test fill button (`⚡ 1-Click Auto-Fill OTP`) alongside quick demo personas (**Riya Mehta**, **Sarah Jenkins**, **Titan Executive Admin**, **Coach Alex**).
 - **Role-Based Dynamic Redirection**:
   - **Members** ➔ Seamlessly routed to **Member Fitness Dashboard** with their personalized pass and attendance records.
   - **Admins** ➔ Routed to **Gym Owner Command Center** with full facility controls unlocked.
@@ -220,7 +220,7 @@ Deploy directly to enterprise AWS infrastructure without local Docker. See [`AWS
 
 | Persona | Role | Facility & Branch | Demo Mobile / Email |
 | :--- | :--- | :--- | :--- |
-| **Tanishka Shah** | Member | Titan Fitness — Baner High Street Franchise | +91 90000 00001 / riya.mehta@example.com |
+| **Riya Mehta** | Member | Titan Fitness — Baner High Street Franchise | +91 90000 00001 / riya.mehta@example.com |
 | **Sarah Jenkins** | Member | Apex Elite — Kalyani Nagar Branch | +91 98233 30002 / member@apexfitness.com |
 | **Titan Executive** | Gym Admin | Titan Fitness Network (Gold Enterprise) | +91 98231 10001 / admin@titan.com |
 | **IronCore Manager** | Gym Admin | IronCore Athletic Club (Silver Tier) | +91 98232 20001 / admin@ironcore.com |
@@ -233,4 +233,4 @@ Deploy directly to enterprise AWS infrastructure without local Docker. See [`AWS
 > **Invention Disclosure:** *Federated Adaptive Multi-Tenant Fitness Infrastructure Operating System (FAM-FIOS)*  
 > **Reference ID:** `24BIT0370-24BIT0390-IDF-01`  
 > **Institution:** Vellore Institute of Technology (VIT SCORE)  
-> **Authors:** Tanishka Shah & Research Collaborators
+> **Authors:** Aadya Agarwal, Tanishka Shah & Research Collaborators
