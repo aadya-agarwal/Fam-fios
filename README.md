@@ -1,5 +1,6 @@
 # FAM-FIOS: Federated Adaptive Multi-Tenant Fitness Infrastructure Operating System
 
+[![Live Demo](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://fam-fios-aadya.streamlit.app)
 [![CI Ready](https://img.shields.io/badge/CI%2FCD-GitHub%20Actions-blue.svg)](./ci/github_actions_ci.yml)
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%20%7C%203.11-blue.svg)](https://www.python.org/downloads/)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.30+-red.svg)](https://streamlit.io/)
@@ -10,6 +11,8 @@
 [![Patent](https://img.shields.io/badge/Invention%20Disclosure-24BIT0370--24BIT0390--IDF--01-yellow.svg)](https://vit.ac.in)
 
 **FAM-FIOS** is an autonomous, privacy-preserving, AI-driven multi-tenant operating system designed for fitness facilities, franchise networks, and enterprise gym chains. Developed based on Invention Disclosure **24BIT0370-24BIT0390-IDF-01** (Vellore Institute of Technology, VIT SCORE), the platform coordinates cryptographic tenant isolation, preemptive capacity scaling, federated machine learning, Amazon S3 cloud checkpointing, AWS SNS zero-password OTP authentication, and multi-stage payment enrollment.
+
+🚀 **Live Demo:** [fam-fios-aadya.streamlit.app](https://fam-fios-aadya.streamlit.app) — pick a demo persona on the login screen and use the 1-click OTP fill to explore.
 
 ### 📚 Publications, Presentations & Guides
 - 📄 **Academic Research Paper & Patent Specification**: [`docs/RESEARCH_PAPER.md`](./docs/RESEARCH_PAPER.md) — Complete IEEE/ACM format paper covering theoretical formulations, differential privacy proofs ($\epsilon=1.5$), and empirical evaluation.
@@ -199,7 +202,7 @@ pytest backend/tests -v
    - **Repository**: `aadya-agarwal/Fam-fios`
    - **Branch**: `main`
    - **Main file path**: `streamlit_app.py`
-4. Click **Deploy!** — your system will receive a permanent live URL.
+4. Click **Deploy!** — your system will receive a permanent live URL (the hosted instance runs at [fam-fios-aadya.streamlit.app](https://fam-fios-aadya.streamlit.app)).
 
 ### Option B: Docker Containerization
 Run FAM-FIOS in an isolated production container:
