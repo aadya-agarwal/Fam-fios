@@ -199,7 +199,7 @@ pytest backend/tests -v
    - **Repository**: `aadya-agarwal/Fam-fios`
    - **Branch**: `main`
    - **Main file path**: `streamlit_app.py`
-4. Click **Deploy!** — your system will receive a permanent live URL (e.g. `https://fam-fios.streamlit.app`).
+4. Click **Deploy!** — your system will receive a permanent live URL.
 
 ### Option B: Docker Containerization
 Run FAM-FIOS in an isolated production container:

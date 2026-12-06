@@ -113,7 +113,7 @@ If you want to build and push container images to Amazon Elastic Container Regis
 1. Click the **CloudShell icon** `(>_)` at the top right header of the AWS Console.
 2. Clone your repository:
    ```bash
-   git clone https://github.com/aadya-agarwal/Fam-fios.git
+   git clone https://github.com/aadya-agarwal/Fam-fios.git fam-fios
    cd fam-fios
    ```
 3. Authenticate with Amazon ECR:

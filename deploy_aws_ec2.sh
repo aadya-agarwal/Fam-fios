@@ -26,7 +26,7 @@ if [ -d "fam-fios" ]; then
 elif [ -f "streamlit_app.py" ]; then
     echo "Already inside fam-fios directory."
 else
-    git clone https://github.com/aadya-agarwal/Fam-fios.git
+    git clone https://github.com/aadya-agarwal/Fam-fios.git fam-fios
     cd fam-fios
 fi
 
