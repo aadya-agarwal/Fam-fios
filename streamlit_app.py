@@ -40,6 +40,21 @@ st.set_page_config(
     initial_sidebar_state="expanded"
 )
 
+# Keep the page at full brightness while Streamlit reruns the script.
+# Streamlit fades out-of-date elements (data-stale="true") during every rerun,
+# which shows up as flicker because most buttons here trigger st.rerun().
+st.markdown(
+    """
+    <style>
+    [data-stale="true"] {
+        opacity: 1 !important;
+        transition: none !important;
+    }
+    </style>
+    """,
+    unsafe_allow_html=True,
+)
+
 # Initialize database and seed showcase gyms if missing
 init_db()
 if not db_store.get_genome("tenant_apex"):
