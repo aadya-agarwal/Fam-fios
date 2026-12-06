@@ -1,4 +1,4 @@
-﻿[theme]
+[theme]
 base = "dark"
 primaryColor = "#3B82F6"
 backgroundColor = "#0F172A"
@@ -8,8 +8,6 @@ font = "sans serif"
 
 [server]
 headless = true
-enableCORS = false
-enableXsrfProtection = false
 maxUploadSize = 200
 
 [browser]

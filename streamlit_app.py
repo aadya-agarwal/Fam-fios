@@ -662,25 +662,23 @@ if portal_mode == "🔐 Member & Admin Login (via OTP)":
                 c_demo1, c_demo2, c_demo3, c_demo4 = st.columns(4)
                 with c_demo1:
                     if st.button("👤 Riya Mehta\n(Titan Member)", use_container_width=True):
-                        st.session_state.login_input_ident = "+91 90000 00001"
+                        st.session_state["login_ident_field"] = "+91 90000 00001"
                         st.rerun()
                 with c_demo2:
                     if st.button("👤 Sarah Jenkins\n(Apex Member)", use_container_width=True):
-                        st.session_state.login_input_ident = "+91 98233 30002"
+                        st.session_state["login_ident_field"] = "+91 98233 30002"
                         st.rerun()
                 with c_demo3:
                     if st.button("🏢 Titan Executive\n(Gym Admin)", use_container_width=True):
-                        st.session_state.login_input_ident = "+91 98231 10001"
+                        st.session_state["login_ident_field"] = "+91 98231 10001"
                         st.rerun()
                 with c_demo4:
                     if st.button("🏋️ Coach Alex\n(IronCore Trainer)", use_container_width=True):
-                        st.session_state.login_input_ident = "+91 98232 20002"
+                        st.session_state["login_ident_field"] = "+91 98232 20002"
                         st.rerun()
                         
-                default_ident = st.session_state.get("login_input_ident", "")
                 user_ident = st.text_input(
                     "📱 Mobile Phone Number or ✉️ Email Address:",
-                    value=default_ident,
                     placeholder="e.g. +91 98220 54321 or your.email@gmail.com",
                     key="login_ident_field"
                 )
@@ -707,7 +705,7 @@ if portal_mode == "🔐 Member & Admin Login (via OTP)":
                         
                         st.session_state.active_otp_record = otp_rec
                         st.session_state.otp_step = "verify"
-                        st.session_state.entered_otp_val = ""
+                        st.session_state["otp_input_field"] = ""
                         st.rerun()
                         
             elif st.session_state.otp_step == "verify":
@@ -763,7 +761,7 @@ if portal_mode == "🔐 Member & Admin Login (via OTP)":
                 col_otp_fill, col_otp_resend = st.columns([1, 1])
                 with col_otp_fill:
                     if st.button("⚡ 1-Click Auto-Fill OTP", use_container_width=True):
-                        st.session_state.entered_otp_val = otp_rec.get('otp', '')
+                        st.session_state["otp_input_field"] = otp_rec.get('otp', '')
                         st.rerun()
                         
                 with col_otp_resend:
@@ -777,12 +775,11 @@ if portal_mode == "🔐 Member & Admin Login (via OTP)":
                         )
                         new_rec["account"] = matched_acc
                         st.session_state.active_otp_record = new_rec
-                        st.session_state.entered_otp_val = ""
+                        st.session_state["otp_input_field"] = ""
                         st.toast(f"📨 New OTP dispatched to {otp_rec.get('raw_identifier', '')}!", icon="📲")
                         st.rerun()
                         
-                curr_otp = st.session_state.get("entered_otp_val", "")
-                entered_otp = st.text_input("Enter 6-Digit OTP:", value=curr_otp, max_chars=6, placeholder="e.g. 123456", key="otp_input_field")
+                entered_otp = st.text_input("Enter 6-Digit OTP:", max_chars=6, placeholder="e.g. 123456", key="otp_input_field")
                 
                 verify_btn = st.button("🔓 Verify OTP & Log In", type="primary", use_container_width=True)
                 
@@ -862,7 +859,7 @@ if portal_mode == "🔐 Member & Admin Login (via OTP)":
                 if st.button("⬅️ Back to Enter Different Number / Email"):
                     st.session_state.otp_step = "request"
                     st.session_state.pop("active_otp_record", None)
-                    st.session_state.entered_otp_val = ""
+                    st.session_state.pop("otp_input_field", None)
                     st.rerun()
 
         with col_login_info:
