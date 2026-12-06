@@ -40,7 +40,7 @@ def test_upload_invoice_sandbox():
     inv_id = "TXN_2026_TEST_01"
     inv_data = {
         "txn_id": inv_id,
-        "member_name": "Tanishka Shah",
+        "member_name": "Riya Mehta",
         "gym": "Titan Fitness Network",
         "amount_inr": 2999.0
     }
